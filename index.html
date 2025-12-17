@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <!-- Meta para controlar zoom en móviles -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <!-- Metas para indexación de Google -->
+  <meta name="description" content="Descubre los pueblos y ciudades más bonitos de la Región de Murcia. Explora Cartagena, Lorca, Caravaca de la Cruz y muchos más destinos turísticos.">
+  <meta name="keywords" content="Murcia, pueblos, ciudades, turismo, Cartagena, Lorca, Caravaca, Región de Murcia">
+  <meta name="author" content="Turismo Murcia">
+  <meta property="og:title" content="Pueblos y Ciudades de Murcia">
+  <meta property="og:description" content="Los lugares más hermosos de la Región de Murcia">
+  <meta property="og:type" content="website">
+  <title>Pueblos y Ciudades de Murcia - Pinterest</title>
+  <link rel="stylesheet" href="index.css">
+  <script src="index.js"></script>
+</head>
+<body>
+  <!-- Estructura basada en divs semánticos -->
+  <div id="container">
+    <!-- Cabecera -->
+    <header>
+      <h1>🏛️ Pueblos y Ciudades de Murcia</h1>
+    </header>
+
+    <!-- Menú lateral -->
+    <aside>
+      <nav>
+        <ul>
+          <li><a href="#todos" class="active">Todos</a></li>
+          <li><a href="#costeros">Costeros</a></li>
+          <li><a href="#interior">Interior</a></li>
+          <li><a href="#historicos">Históricos</a></li>
+          <li><a href="#favoritos">Mis Favoritos</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <!-- Cuerpo principal con fotos en Flex -->
+    <main id="gallery">
+      <!-- Tarjetas de lugares (W3Schools: Cards) -->
+      <!-- Imágenes de Picsum Photos -->
+      <article class="card" data-id="1" data-category="costeros historicos">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=1" alt="Cartagena">
+          <div class="overlay">
+            <div class="overlay-text">Puerto histórico con teatro romano</div>
+            <div class="overlay-actions">
+              <!-- Icono de "Me gusta" - al pulsar cambia de ♡ a ♥ -->
+              <button class="like-btn" onclick="toggleLike(event, 1)" aria-label="Me gusta">♡</button>
+              <!-- Icono de enlace exterior -->
+              <button class="link-btn" onclick="window.open('https://www.cartagena.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Cartagena</h3>
+          <p>Ciudad portuaria con más de 3.000 años de historia</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="2" data-category="interior historicos">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=2" alt="Lorca">
+          <div class="overlay">
+            <div class="overlay-text">Castillo medieval impresionante</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 2)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.lorca.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Lorca</h3>
+          <p>Ciudad del Sol con impresionante fortaleza</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="3" data-category="interior historicos">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=3" alt="Caravaca">
+          <div class="overlay">
+            <div class="overlay-text">Ciudad Santa con la Cruz milagrosa</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 3)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.caravaca.org', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Caravaca de la Cruz</h3>
+          <p>Una de las cinco ciudades santas del mundo</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="4" data-category="costeros">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=4" alt="Águilas">
+          <div class="overlay">
+            <div class="overlay-text">Playas y carnaval de interés turístico</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 4)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.aguilas.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Águilas</h3>
+          <p>Costa cálida con 28 playas de ensueño</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="5" data-category="costeros">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=5" alt="Mazarrón">
+          <div class="overlay">
+            <div class="overlay-text">Bahías cristalinas y patrimonio minero</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 5)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.mazarron.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Mazarrón</h3>
+          <p>Playas vírgenes y cultura minera</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="6" data-category="interior historicos">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=6" alt="Mula">
+          <div class="overlay">
+            <div class="overlay-text">Patrimonio histórico artístico excepcional</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 6)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.mula.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Mula</h3>
+          <p>Villa con castillo y centro histórico monumental</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="7" data-category="interior">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=7" alt="Moratalla">
+          <div class="overlay">
+            <div class="overlay-text">Naturaleza salvaje y arte rupestre</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 7)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.moratalla.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Moratalla</h3>
+          <p>Paraíso natural con arte rupestre UNESCO</p>
+        </div>
+      </article>
+
+      <article class="card" data-id="8" data-category="interior historicos">
+        <div class="card-image">
+          <img src="https://picsum.photos/500/600?random=8" alt="Murcia ciudad">
+          <div class="overlay">
+            <div class="overlay-text">Capital con catedral barroca espectacular</div>
+            <div class="overlay-actions">
+              <button class="like-btn" onclick="toggleLike(event, 8)" aria-label="Me gusta">♡</button>
+              <button class="link-btn" onclick="window.open('https://www.murcia.es', '_blank')" aria-label="Visitar web">🔗</button>
+            </div>
+          </div>
+        </div>
+        <div class="card-content">
+          <h3>Murcia Capital</h3>
+          <p>Huerta, gastronomía y arquitectura barroca</p>
+        </div>
+      </article>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+      <p>&copy; 2024 Turismo Región de Murcia. Todos los derechos reservados.</p>
+    </footer>
+  </div>
+
+ 
+</body>
+</html>
